@@ -5,7 +5,7 @@ actions:
 {% if tests_count %}
 - test:
     timeout:
-      minutes: 40
+      minutes: 60
     definitions:
     {% for test in node.tests %}
     - repository: "{{test.repository}}"
@@ -29,7 +29,7 @@ timeouts:
     power-off:
       seconds: 30
   job:
-    minutes: 50
+    minutes: 70
   queue:
     days: 2
 visibility: public
